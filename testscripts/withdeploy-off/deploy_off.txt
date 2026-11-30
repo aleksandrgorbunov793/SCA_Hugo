@@ -1,0 +1,3 @@
+! hugo deploy --force
+# Issue 13012
+stderr 'the deploy command requires the deploy edition'
